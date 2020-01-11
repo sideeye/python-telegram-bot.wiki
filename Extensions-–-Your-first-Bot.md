@@ -19,7 +19,7 @@ First, you have to create an `Updater` object. Replace `'TOKEN'` with your Bot's
 
 ```python
 >>> from telegram.ext import Updater
->>> updater = Updater(token='TOKEN')
+>>> updater = Updater(token='770367490:AAEszqfP9jDprUole-20qzBV8gY3kBGeCZk')
 ```
 **Related docs:** [telegram.ext.Updater](http://pythonhosted.org/python-telegram-bot/telegram.ext.updater.html#telegram.ext.updater.Updater)
 
@@ -149,4 +149,4 @@ Learn about the library exceptions and best practices in [Exception Handling](ht
 
 You want *moar features*? Check out [Extensions – JobQueue](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Extensions-%E2%80%93-JobQueue)!
 
-Or: Get inspired by our example Bots in the [examples folder](https://github.com/python-telegram-bot/python-telegram-bot/tree/master/examples).
+Or: Get inspired by our example Bots in the [examples folder](https://github.com/python-telegram-bot/python-telegram-bot/tree/master/examples)
